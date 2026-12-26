@@ -1,0 +1,23 @@
+{
+  "title": "Waydroid Apps",
+  "install_apk": "Install APK",
+  "refresh": "Refresh",
+  "remove": "Remove",
+  "cancel": "Cancel",
+  "close": "Close",
+  "start": "Start",
+  "not_running": "Waydroid is not running",
+  "starting": "Starting Waydroid",
+  "not_installed": "Waydroid is not installed",
+  "loading": "Loading",
+  "no_apps": "No apps",
+  "load_failed": "Could not load apps",
+  "select_apk": "Select APK",
+  "installed": "APK installed",
+  "install_failed": "Could not install APK",
+  "removed": "{name} removed",
+  "remove_failed": "Could not remove app",
+  "shortcut_failed": "Could not update shortcut",
+  "start_failed": "Could not start Waydroid",
+  "zenity_missing": "zenity is not installed"
+}

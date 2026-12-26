@@ -1,0 +1,25 @@
+id = "da-damov/waydroid-apps-manager"
+name = "Waydroid Apps Manager"
+version = "1.0.0"
+plugin_api = 26
+author = "da-damov"
+license = "AGPL-3.0-only"
+dependencies = ["waydroid", "zenity", "update-desktop-database", "sh", "sleep", "sudo"]
+tags = ["panel", "launcher", "system", "utility"]
+icon = "device-mobile"
+description = "Manage installed Waydroid apps and their menu shortcuts."
+
+[[panel]]
+id = "manager"
+entry = "panel.luau"
+width = 440
+height = 540
+placement = "floating"
+position = "center"
+
+[[launcher_provider]]
+id = "launcher"
+entry = "launcher.luau"
+prefix = "waydroid"
+glyph = "device-mobile"
+include_in_global_search = false

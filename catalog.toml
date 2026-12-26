@@ -1,0 +1,13 @@
+[[plugin]]
+id = "da-damov/waydroid-apps-manager"
+name = "Waydroid Apps Manager"
+version = "1.0.0"
+author = "da-damov"
+license = "AGPL-3.0-only"
+icon = "device-mobile"
+description = "Manage installed Waydroid apps and their menu shortcuts."
+plugin_api = 26
+tags = ["panel", "launcher", "system", "utility"]
+dependencies = ["waydroid", "zenity", "update-desktop-database", "sh", "sleep", "sudo"]
+updated_at = 1798295379
+added_at = 1798295379
