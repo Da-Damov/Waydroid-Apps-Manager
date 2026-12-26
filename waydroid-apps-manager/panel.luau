@@ -441,28 +441,21 @@ local function checkRemoved(app, attempts, onPresent)
 end
 
 local function removeSystemApp(app)
-  if not noctalia.commandExists("sudo") then
+  if not noctalia.commandExists("zenity") or not noctalia.commandExists("sudo") then
     finishRemove(app, false)
     return
   end
-  local accepted = noctalia.runAsync({
-    "sudo",
-    "-n",
-    "waydroid",
-    "shell",
-    "--",
-    "pm",
-    "uninstall",
-    "--user",
-    "0",
-    app.package,
-  }, function(result)
+  local command = "pass=$(zenity --password --title=" .. shellQuote(noctalia.tr("password_prompt"))
+    .. " 2>/dev/null) || exit 1; "
+    .. "printf '%s\\n' \"$pass\" | sudo -S -p '' waydroid shell -- pm uninstall --user 0 "
+    .. shellQuote(app.package)
+  local accepted = noctalia.runAsync({ "sh", "-c", command }, function(result)
     if result.exitCode ~= 0 then
       finishRemove(app, false)
       return
     end
     checkRemoved(app, 2, nil)
-  end, 30000)
+  end, 60000)
   if not accepted then
     finishRemove(app, false)
   end

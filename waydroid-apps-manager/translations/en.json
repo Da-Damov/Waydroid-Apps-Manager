@@ -19,5 +19,6 @@
   "remove_failed": "Could not remove app",
   "shortcut_failed": "Could not update shortcut",
   "start_failed": "Could not start Waydroid",
-  "zenity_missing": "zenity is not installed"
+  "zenity_missing": "zenity is not installed",
+  "password_prompt": "Password"
 }
